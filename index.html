@@ -1,117 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Salman Sangi</title>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --accent: #2563eb;
-      --border: #e5e7eb;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #111827;
-        --text: #f3f4f6;
-        --muted: #9ca3af;
-        --accent: #60a5fa;
-        --border: #374151;
-      }
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem;
-    }
-    header {
-      margin-bottom: 2.5rem;
-    }
-    h1 {
-      font-size: 2rem;
-      margin: 0 0 0.5rem 0;
-    }
-    .subtitle {
-      color: var(--muted);
-      font-size: 1.1rem;
-      margin: 0;
-    }
-    section {
-      margin-bottom: 2.5rem;
-    }
-    h2 {
-      font-size: 1.25rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.4rem;
-      margin-bottom: 1rem;
-    }
-    .project {
-      margin-bottom: 1.25rem;
-    }
-    .project-title {
-      font-weight: 600;
-      margin: 0;
-    }
-    .project-desc {
-      color: var(--muted);
-      margin: 0.25rem 0 0 0;
-      font-size: 0.95rem;
-    }
-    .links {
-      display: flex;
-      gap: 1.25rem;
-      flex-wrap: wrap;
-    }
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salman Sangi | Digital twins for steel and industry</title>
+<meta name="description" content="Salman Sangi is the cofounder and CEO of AlsanX in Montréal. Simulation, digital twins and operator training for steel plants, ports, warehouses and factories.">
+<meta name="theme-color" content="#042457">
+<link rel="canonical" href="https://salmansangi.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Salman Sangi">
+<meta property="og:description" content="I used to sell steel plants. Now I build their digital twins.">
+<meta property="og:url" content="https://salmansangi.github.io/">
+<meta property="og:image" content="https://salmansangi.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Salman Sangi","jobTitle":"Cofounder and CEO","worksFor":{"@type":"Organization","name":"AlsanX","url":"https://alsanx.com/"},"address":{"@type":"PostalAddress","addressLocality":"Montréal","addressRegion":"QC","addressCountry":"CA"},"url":"https://salmansangi.github.io/","image":"https://salmansangi.github.io/img/salman-sangi.jpg","sameAs":["https://www.linkedin.com/in/salman-sangi-532156297/","https://github.com/salmansangi"]}
+</script>
+<style>
+@font-face{font-family:"Space Grotesk";src:url(fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  color-scheme:light;
+  --navy:#042457; --blue:#1d4072; --deep:#142b47; --foot:#002961;
+  --orange:#ff4200; --ember:#d93800; --glow:#ff8a5c;
+  --ink:#141617; --soft:#5b6376; --line:#e4e7ee; --mist:#f7f8fa; --pale:#c9d5e6;
+  --head:"Space Grotesk",Arial,sans-serif; --body:Inter,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 var(--body);-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue)}
+a:hover{color:var(--ember)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);color:var(--navy);margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.12;letter-spacing:-.025em;font-weight:700}
+h3{font-size:21px;line-height:1.2;letter-spacing:-.01em;font-weight:700}
+p{margin:0;text-wrap:pretty}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:72px}
+.brand{font:700 21px/1 var(--head);letter-spacing:-.02em;color:var(--navy);text-decoration:none;white-space:nowrap}
+.brand i{font-style:normal;color:var(--orange)}
+.menu{display:flex;gap:26px;margin-left:auto;font:600 16px/1 var(--head)}
+.menu a{color:var(--ink);text-decoration:none;padding:10px 0;white-space:nowrap}
+.menu a:hover{color:var(--ember)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 16px/1.1 var(--head);padding:17px 22px;border-radius:5px;border:2px solid var(--ember);background:var(--ember);color:#fff;text-decoration:none;white-space:nowrap}
+.btn:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.line{background:transparent;border-color:var(--blue);color:var(--blue)}
+.btn.line:hover{background:var(--blue);color:#fff}
+.btn.small{padding:11px 16px;font-size:15px}
+.ar{width:16px;height:16px;flex:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#eef0f6 0 13%,transparent 13.1% 86%,#eef0f6 86.1%)}
+.dots{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:64px;align-items:center;padding-top:76px;padding-bottom:76px}
+.eye{font:700 13px/1.4 var(--head);letter-spacing:.09em;text-transform:uppercase;color:var(--ember)}
+h1{font-size:clamp(44px,6.2vw,76px);line-height:.98;letter-spacing:-.045em;font-weight:700;margin:14px 0 20px}
+.say{font:700 clamp(22px,2.5vw,31px)/1.22 var(--head);letter-spacing:-.02em;color:var(--navy);text-wrap:balance}
+.say>span{display:block}
+.brush{display:inline;font-style:normal;background:linear-gradient(178deg,transparent 38%,rgba(255,66,0,.24) 40% 88%,transparent 90%);border-radius:40% 12% 50% 18%;padding:0 .12em;margin:0 -.12em}
+.lead{max-width:39em;margin-top:18px;font-size:17px;color:#2b3444}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.also{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px;font-size:15px}
+.frame{position:relative;justify-self:center;width:min(100%,372px);filter:drop-shadow(0 26px 44px rgba(29,64,114,.24))}
+.frame:before,.frame:after{content:"";position:absolute;width:40px;height:40px;border:4px solid var(--blue)}
+.frame:before{left:-14px;top:-14px;border-right:0;border-bottom:0}
+.frame:after{right:-14px;bottom:-14px;border-color:var(--orange);border-left:0;border-top:0}
+
+/* facts */
+.facts{list-style:none;margin:0;padding:34px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.facts li{padding:6px 24px;border-left:1px solid var(--line)}
+.facts li:first-child{padding-left:0;border-left:0}
+.facts b{display:block;font:700 29px/1.15 var(--head);letter-spacing:-.025em;color:var(--navy)}
+.facts i{display:block;font:600 12.5px/1.4 var(--head);letter-spacing:.07em;text-transform:uppercase;color:var(--soft);margin-top:5px}
+.facts p{font-size:14.5px;line-height:1.45;color:#3b4454;margin-top:10px;padding-top:10px;position:relative}
+.facts p:before{content:"";position:absolute;top:0;left:0;width:24px;height:2px;background:var(--orange)}
+
+/* sections */
+section{padding:84px 0}
+.mid{text-align:center;max-width:760px;margin:0 auto 44px}
+.mid .eye{display:inline-flex;align-items:center;gap:12px;margin-bottom:12px}
+.mid .eye:before,.mid .eye:after{content:"";width:26px;height:2px;background:var(--orange)}
+.mid p.sub{margin-top:12px;color:var(--soft)}
+.mist{background:var(--mist)}
+
+/* project cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:5px;overflow:hidden;color:inherit;text-decoration:none}
+.card:hover{color:inherit;border-color:#c4ccda;box-shadow:0 18px 38px rgba(4,36,87,.1)}
+.pic{position:relative}
+.pic img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.tag{position:absolute;left:14px;bottom:12px;background:var(--ember);color:#fff;font:700 12.5px/1 var(--head);padding:6px 9px;border-radius:4px}
+.in{display:flex;flex-direction:column;flex:1;padding:20px 20px 16px}
+.in>p{margin-top:9px;color:var(--soft);font-size:15px;line-height:1.55}
+.key{display:flex;gap:10px;align-items:baseline;margin-top:auto;padding-top:14px}
+.key b{font:700 27px/1.1 var(--head);letter-spacing:-.02em;color:var(--orange);white-space:nowrap}
+.key span{font-size:14.5px;line-height:1.35;color:var(--soft)}
+.go{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:13px;border-top:1px solid var(--line);font:600 15px/1 var(--head);color:var(--blue)}
+.go svg{width:28px;height:28px;padding:6px;border:1.5px solid var(--blue);border-radius:50%}
+.card:hover .go svg{background:var(--blue);color:#fff}
+
+.more{text-align:center;margin-top:38px}
+
+/* steel band */
+.band{background:var(--blue);color:var(--pale)}
+.band h2,.band h3,.band b{color:#fff}
+.band .eye{color:var(--glow)}
+.wide{margin:0 0 36px}
+.wide img{width:100%;border-radius:5px}
+.wide figcaption{margin-top:9px;font-size:14px;color:var(--pale)}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:start}
+.split>div p+p{margin-top:14px}
+.deals{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.deals li{background:var(--deep);border:1px solid rgba(255,255,255,.14);border-radius:5px;padding:22px 24px}
+.sum{font:700 36px/1 var(--head);letter-spacing:-.03em;color:var(--glow)}
+.sum small{font:600 15px/1 var(--head);letter-spacing:0;color:var(--pale);margin-left:8px}
+.deals h3{margin:12px 0 5px;font-size:20px}
+.deals li>p:last-child{font-size:15px}
+
+.band .mid p.sub{color:var(--pale)}
+.last .mid{margin-bottom:28px}
+.last .acts{justify-content:center;margin:0}
+.band .btn.line{border-color:rgba(255,255,255,.55);color:#fff}
+.band .btn.line:hover{background:#fff;color:var(--navy)}
+.band .btn:not(.line):hover{background:#fff;border-color:#fff;color:var(--navy)}
+
+.links{display:flex;flex-wrap:wrap;gap:4px 18px}
+.rows h3 a{color:var(--navy);text-decoration-color:#b9c3d4;text-underline-offset:3px}
+.rows h3 a:hover{color:var(--ember)}
+
+/* two cards */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.duo article{background:#fff;border:1px solid var(--line);border-radius:5px;padding:28px}
+.duo h3{font-size:25px;margin:4px 0 10px}
+.duo article>p:last-child{color:#3b4454}
+
+/* background */
+.cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px}
+.cols .rows li{grid-template-columns:112px minmax(0,1fr);gap:4px 18px}
+.note{margin-top:20px;font-size:15px;color:var(--soft)}
+
+/* rows */
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 26px;padding:18px 0;border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.when{font:600 15px/1.6 var(--head);color:var(--soft)}
+.rows h3{font-size:18.5px;line-height:1.35}
+.rows p{color:#3b4454;font-size:15.5px;margin-top:3px}
+
+footer{background:var(--foot);color:var(--pale);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-top:26px;padding-bottom:26px}
+.fine{width:100%;font-size:13.5px}
+footer a{color:#fff}
+footer a:hover{color:var(--glow)}
+
+@media(max-width:980px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero .wrap{gap:44px;grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 0}
+  .facts li:nth-child(odd){padding-left:0;border-left:0}
+}
+@media(max-width:760px){
+  .top .wrap{flex-wrap:wrap;gap:0 16px;padding-top:12px}
+  .top .btn{margin-left:auto}
+  .menu{order:3;width:100%;margin:6px 0 0;gap:0;justify-content:space-between;font-size:15px}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:44px;padding-bottom:56px}
+  .frame{order:-1;width:220px;justify-self:start;margin-left:14px}
+  section{padding:60px 0}
+  .duo,.split,.cols{grid-template-columns:minmax(0,1fr)}
+  .cards{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:24px;margin:0 -24px;padding:0 24px 14px}
+  .card{flex:0 0 84%;scroll-snap-align:start}
+  .split{gap:30px}
+  .cols{gap:44px}
+  .cols .rows li{grid-template-columns:minmax(0,1fr)}
+  .facts b{font-size:25px}
+  .rows li{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ar" viewBox="0 0 16 16"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
 
-  <header>
-    <h1>Salman Sangi</h1>
-    <p class="subtitle">Industrial Simulation, Digital Twins & AI Systems</p>
-  </header>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home">Salman Sang<i>i</i></a>
+  <nav class="menu" aria-label="Main">
+    <a href="#work">Work</a><a href="#steel">Steel</a><a href="#products">Products</a><a href="#experience">Experience</a><a href="#talks">Talks</a>
+  </nav>
+  <a class="btn small" href="https://alsanx.com/appointment/">Book a call</a>
+</div></header>
 
-  <section>
-    <h2>About</h2>
-    <p>
-      Welcome to my personal site. I focus on industrial automation, simulation modeling, 
-      and practical AI systems. Feel free to explore my work or reach out below.
-    </p>
-  </section>
-
-  <section>
-    <h2>Projects</h2>
-    <div class="project">
-      <p class="project-title"><a href="#">Project One</a></p>
-      <p class="project-desc">Brief one-sentence description of what this project does and the tools used.</p>
+<main>
+<div class="hero" id="home">
+  <svg class="dots" aria-hidden="true"><defs>
+    <pattern id="d" width="96" height="96" patternUnits="userSpaceOnUse"><g fill="#1d4072" fill-opacity=".38"><path d="M8 10h3v3h-3zM34 22h3v3h-3zM60 8h3v3h-3zM84 30h3v3h-3zM16 46h3v3h-3zM72 56h3v3h-3zM30 74h3v3h-3zM88 84h3v3h-3z"/></g><g fill="#ff4200" fill-opacity=".5"><path d="M48 40h3v3h-3zM6 82h3v3h-3zM54 88h3v3h-3z"/></g></pattern>
+    <linearGradient id="f"><stop offset="0" stop-color="#fff"/><stop offset=".09" stop-color="#fff" stop-opacity="0"/><stop offset=".84" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="k"><rect width="100%" height="100%" fill="url(#f)"/></mask></defs>
+    <rect width="100%" height="100%" fill="url(#d)" mask="url(#k)"/></svg>
+  <div class="wrap">
+    <div>
+      <p class="eye">Cofounder and CEO, AlsanX, Montréal</p>
+      <h1>Salman Sangi</h1>
+      <p class="say"><span>I used to sell steel plants.</span> <span>Now I build their <em class="brush">digital twins</em>.</span></p>
+      <p class="lead">At AlsanX we help steel plants, ports, warehouses and factories find what slows them down, and test the fix on a digital twin before anyone spends money on the floor.</p>
+      <div class="acts">
+        <a class="btn" href="https://alsanx.com/appointment/">Book a call <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
+        <a class="btn line" href="Salman-Sangi-CV.pdf">Open my CV (PDF)</a>
+      </div>
+      <p class="also"><a href="https://www.linkedin.com/in/salman-sangi-532156297/">LinkedIn</a><a href="mailto:sangi@alsanx.com">sangi@alsanx.com</a><a href="https://alsanx.com/">alsanx.com</a></p>
     </div>
-    <div class="project">
-      <p class="project-title"><a href="#">Project Two</a></p>
-      <p class="project-desc">Brief one-sentence description of another key project or case study.</p>
-    </div>
-  </section>
+    <div class="frame"><img src="img/salman-sangi.jpg" width="666" height="666" alt="Salman Sangi"></div>
+  </div>
+</div>
 
-  <section>
-    <h2>Connect</h2>
-    <div class="links">
-      <a href="https://github.com">GitHub</a>
-      <a href="https://linkedin.com">LinkedIn</a>
-      <a href="mailto:you@example.com">Email</a>
-    </div>
-  </section>
+<div class="wrap"><ul class="facts">
+  <li><b>€100M</b><i>Contracts won</i><p>Two meltshops for Sarralle, in 2019 and 2021</p></li>
+  <li><b>10+ years</b><i>In steelmaking</i><p>From structural design to contract negotiation</p></li>
+  <li><b>6 case studies</b><i>Published</i><p>With results, on alsanx.com and anylogic.com</p></li>
+  <li><b>Centech</b><i>Fall 2026 cohort</i><p>The Montréal accelerator, with ALSANX Inspector</p></li>
+</ul></div>
 
+<section class="mist" id="work"><div class="wrap">
+  <div class="mid"><p class="eye">Selected work</p><h2>What changed on the floor</h2><p class="sub">Six AlsanX projects, built with AnyLogic, NVIDIA Omniverse and VR. We keep client names private, but the method and the results are in each case study.</p></div>
+  <div class="cards" tabindex="0" role="region" aria-label="Selected projects">
+    <a class="card" href="https://www.anylogic.com/resources/case-studies/high-fidelity-steel-production-digital-twin-with-ai-analytics/"><div class="pic"><img src="img/meltshop-twin.webp" width="1040" height="585" alt="3D model of a meltshop with three continuous casters"><span class="tag">Steel</span></div><div class="in"><h3>Digital twin of a full meltshop</h3><p>Furnaces, ladles, cranes and casting for an American steel producer, with VR for operators and AI that writes the KPI report.</p><p class="key"><b>1 twin</b><span>for the whole meltshop</span></p><p class="go">Case study by AnyLogic <svg aria-hidden="true"><use href="#ar"/></svg></p></div></a>
+    <a class="card" href="https://alsanx.com/case-studies/steel-plant-logistics-simulation/"><div class="pic"><img src="img/truck-logistics.webp" width="1040" height="585" loading="lazy" alt="3D model of trucks passing the weighbridge gate of a steel plant"><span class="tag">Steel logistics</span></div><div class="in"><h3>The truck queue that disappeared</h3><p>We changed how trucks were scheduled and routed. No new gates, no new lanes.</p><p class="key"><b>0 trucks</b><span>waiting at peak</span></p><p class="go">Read the case study <svg aria-hidden="true"><use href="#ar"/></svg></p></div></a>
+    <a class="card" href="https://alsanx.com/case-studies/vr-furnace-training-cost-reduction/"><div class="pic"><img src="img/vr-furnace-training.webp" width="1040" height="585" loading="lazy" alt="VR scene of a ladle with liquid steel beside the furnace platform"><span class="tag">Operator training</span></div><div class="in"><h3>Furnace training in VR</h3><p>Operators learn the furnace before they touch the real one. Accuracy up 20%, training cost down by at least 50%.</p><p class="key"><b>1 week</b><span>of onboarding, not months</span></p><p class="go">Read the case study <svg aria-hidden="true"><use href="#ar"/></svg></p></div></a>
+    <a class="card" href="https://alsanx.com/case-studies/prefab-concrete-factory-simulation/"><div class="pic"><img src="img/precast-factory.webp" width="1040" height="585" loading="lazy" alt="3D model of a precast concrete factory with three halls and batching plants"><span class="tag">Manufacturing</span></div><div class="in"><h3>Digital shadow of a precast factory</h3><p>Three halls, two batching plants and 34 molds, with the same equipment and the same floor.</p><p class="key"><b>3.5%</b><span>more productivity</span></p><p class="go">Read the case study <svg aria-hidden="true"><use href="#ar"/></svg></p></div></a>
+    <a class="card" href="https://alsanx.com/case-studies/port-terminal-simulation/"><div class="pic"><img src="img/container-terminal.webp" width="1040" height="585" loading="lazy" alt="3D model of a container terminal with quay cranes, trucks and a ship"><span class="tag">Ports</span></div><div class="in"><h3>Scheduling for a container terminal</h3><p>Ships, cranes and trucks scheduled together, with 8% fewer truck moves inside the terminal.</p><p class="key"><b>15%</b><span>less time per container</span></p><p class="go">Read the case study <svg aria-hidden="true"><use href="#ar"/></svg></p></div></a>
+    <a class="card" href="https://alsanx.com/case-studies/warehouse-simulation-resource-optimisation/"><div class="pic"><img src="img/warehouse.webp" width="1040" height="585" loading="lazy" alt="3D model of a warehouse with racks and forklifts"><span class="tag">Warehousing</span></div><div class="in"><h3>A warehouse that ran out of hours</h3><p>A food distributor in the GCC. All the work now fits in one shift, with 12 to 15% less use of resources.</p><p class="key"><b>8 hours</b><span>for the full day of work</span></p><p class="go">Read the case study <svg aria-hidden="true"><use href="#ar"/></svg></p></div></a>
+  </div>
+  <p class="more"><a class="btn line" href="https://alsanx.com/case-studies/">See all case studies <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a></p>
+</div></section>
+
+<section class="band" id="steel"><div class="wrap">
+  <div class="mid"><p class="eye">Before the twins</p><h2>I know the plant behind the model</h2></div>
+  <figure class="wide"><img src="img/electric-arc-furnace.webp" width="1400" height="488" loading="lazy" alt="3D model of a meltshop floor with an electric arc furnace, ladle cars and conveyors"><figcaption>An electric arc furnace, ladle cars and conveyors in one of our models</figcaption></figure>
+  <div class="split">
+    <div>
+      <p>I started in 2014 on the engineering side of Sarralle steel projects: civil and structural design first, then the coordination of the electrical, automation, mechanical, process and civil teams.</p>
+      <p>From 2016 to 2022 I was Sarralle's independent commercial representative in the Middle East. I worked through my own agency, not as an employee, and I followed both contracts from the first contact to the technical clarification, the negotiation and the award.</p>
+      <p><b>If you build plant equipment,</b> we can model your furnace or your full plant, test the layout before it is built, and train the operators before startup.</p>
+    </div>
+    <ul class="deals">
+      <li><p class="sum">€70M <small>2021</small></p><h3>Meltshop, 1.2 million tonnes per year</h3><p>180 t electric arc furnace, two ladle furnaces, two vacuum degassing units and a six strand caster for special steel billets.</p></li>
+      <li><p class="sum">€30M <small>2019</small></p><h3>Special steel meltshop, 300,000 tonnes per year</h3><p>40 t electric arc furnace, ladle furnace, vacuum degassing and a two strand caster, with hot charging to the rolling mill.</p></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="mist" id="products"><div class="wrap">
+  <div class="mid"><p class="eye">Products</p><h2>What I am building, and what I have built</h2></div>
+  <div class="duo">
+    <article><p class="when">Now, with AlsanX</p><h3>ALSANX Inspector</h3><p>Inspection planning that starts from the CAD model. It connects engineering, fabrication and quality control in one flow. We brought it to the fall 2026 cohort of <a href="https://centech.co/">Centech</a> in Montréal.</p></article>
+    <article><p class="when">2009 to 2017, at Karma</p><h3>Antibiograph</h3><p>A medical device that reads antibiotic tests by image analysis. I wrote the first software as a student at Sharif, then led product development with a team of six. About 400 devices were sold by 2017. It took first place at the national Sheikh Bahai Technopreneurship Festival in 2011.</p></article>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="mid"><p class="eye">Background</p><h2>Experience and education</h2></div>
+  <div class="cols">
+    <div>
+      <ul class="rows">
+        <li><p class="when">2025 to now</p><div><h3>Cofounder and CEO, <a href="https://alsanx.com/">AlsanX</a>, Montréal</h3><p>Industrial engineering with simulation, digital twins and AI.</p></div></li>
+        <li><p class="when">2022 to now</p><div><h3>Founder and General Manager, <a href="https://www.emaablue.com/">EMAA Blue Industries</a>, Dubai</h3><p>Official distributor of AnyLogic and anyLogistix in the UAE, Saudi Arabia, Qatar and Oman. The engineering work is done by AlsanX.</p></div></li>
+        <li><p class="when">2022 to 2025</p><div><h3>Cofounder, engineering and fabrication companies, Spain and Turkey</h3><p>About €10M of engineering, furnaces and machines for aluminum and steel plants, with customers in Europe and the United States.</p></div></li>
+        <li><p class="when">2016 to 2022</p><div><h3>Independent commercial representative, Sarralle, Middle East</h3><p>Tendering, procurement and contract negotiation for steelmaking plants.</p></div></li>
+        <li><p class="when">2014 to 2016</p><div><h3>Engineering and coordination, Sarralle steel projects</h3></div></li>
+        <li><p class="when">2009 to 2014</p><div><h3>Civil engineer and project coordinator, Tehran</h3><p>Steel plants and precast concrete, and teaching at university. Today we build digital twins of precast factories, so I came back to where I started.</p></div></li>
+      </ul>
+    </div>
+    <div>
+      <ul class="rows">
+        <li><p class="when">2022</p><div><h3>Master's in international business</h3><p>HEC Montréal. My thesis was on how steel industry companies go international.</p></div></li>
+        <li><p class="when">2012 to 2015</p><div><h3>Doctoral studies in civil engineering</h3><p>Iran University of Science and Technology. Research on complex networks for climate and rainfall modelling. Proposal approved, degree not completed.</p></div></li>
+        <li><p class="when">2011</p><div><h3>MSc in civil engineering</h3><p>Sharif University of Technology</p></div></li>
+        <li><p class="when">2008</p><div><h3>BSc in civil engineering</h3><p>Persian Gulf University</p></div></li>
+      </ul>
+      <p class="note">Papers, books, honors, teaching and test scores are in <a href="Salman-Sangi-CV.pdf">my CV</a>. I speak Persian, English and Spanish.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="mist" id="talks"><div class="wrap">
+  <div class="mid"><p class="eye">On stage and on paper</p><h2>Talks and writing</h2></div>
+  <div class="cols">
+    <div>
+      <ul class="rows">
+        <li><p class="when">Sep 2026</p><div><h3>How to Model Without Modeling?</h3><p>AlsanX session, AnyLogic Conference 2026. AI agents build a warehouse model from a description, and the modeler reviews every step.</p><p class="links"><a href="https://www.youtube.com/watch?v=yO3hlG3FIqk">Video</a><a href="https://alsanx.com/wp-content/uploads/2026/09/AlsanX-How-to-Model-Without-Modeling.pdf">Slides</a><a href="https://alsanx.com/post/anylogic-conference-2026-alsanx/">Write up</a></p></div></li>
+        <li><p class="when">Jul 2026</p><div><h3>Transforming Process Simulation with Operator in the Loop Digital Twins</h3><p>AnyLogic webinar with Hamid Tikani. What happens when a real operator sits inside the simulation.</p><p class="links"><a href="https://www.youtube.com/watch?v=MPrDIvPrjhE">Video</a><a href="https://alsanx.com/wp-content/uploads/2026/07/From-Process-Simulation-to-Operator-in-the-Loop-Training.pdf">Slides</a><a href="https://alsanx.com/post/webinar-process-simulation-operator-training-anylogic-digital-twins/">Write up</a></p></div></li>
+        <li><p class="when">Sep 2025</p><div><h3>Simulation, AI Powered Reporting, and Visualization via Omniverse</h3><p>AnyLogic Conference 2025, with Hamid Tikani. The digital twin of a steel meltshop.</p><p class="links"><a href="https://www.anylogic.com/resources/case-studies/high-fidelity-steel-production-digital-twin-with-ai-analytics/">Case study</a><a href="https://www.anylogic.com/blog/the-future-of-simulation-highlights-from-the-anylogic-conference-2025/">Conference highlights</a></p></div></li>
+      </ul>
+    </div>
+    <div>
+      <ul class="rows">
+        <li><p class="when">Nov 2026</p><div><h3><a href="https://alsanx.com/post/production-line-simulation/">Production line simulation before capital investment</a></h3></div></li>
+        <li><p class="when">Nov 2026</p><div><h3><a href="https://alsanx.com/post/digital-twin-predictive-maintenance/">Predictive maintenance, from sensor data to a decision</a></h3></div></li>
+        <li><p class="when">Oct 2026</p><div><h3><a href="https://alsanx.com/post/virtual-commissioning-manufacturing/">Testing PLC logic before startup</a></h3></div></li>
+      </ul>
+      <p class="note">More on the <a href="https://alsanx.com/blog/">AlsanX blog</a>.</p>
+    </div>
+  </div>
+</div></section>
+<section class="band last" id="contact"><div class="wrap">
+  <div class="mid"><p class="eye">Contact</p><h2>Something in your plant is slow and nobody can tell you why?</h2><p class="sub">Tell me about it. If you prefer to look first, the readiness evaluation takes 3 minutes, it is free, and it does not ask for your contact details.</p></div>
+  <p class="acts"><a class="btn" href="https://alsanx.com/appointment/">Book a call <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a><a class="btn line" href="https://alsanx.com/digital-readiness/">Start the evaluation</a><a class="btn line" href="mailto:sangi@alsanx.com">sangi@alsanx.com</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Salman Sangi, Montréal, Canada</p>
+  <p class="links"><a href="mailto:sangi@alsanx.com">Email</a><a href="https://www.linkedin.com/in/salman-sangi-532156297/">LinkedIn</a><a href="https://alsanx.com/">AlsanX</a><a href="https://www.emaablue.com/">EMAA Blue</a><a href="Salman-Sangi-CV.pdf">CV</a></p>
+  <p class="fine">Project images come from AlsanX and EMAA Blue models. AnyLogic, anyLogistix and NVIDIA Omniverse are trademarks of their owners.</p>
+</div></footer>
 </body>
 </html>
