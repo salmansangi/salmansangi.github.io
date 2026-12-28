@@ -92,6 +92,22 @@ section{padding:84px 0}
 .mid p.sub{margin-top:12px;color:var(--soft)}
 .mist{background:var(--mist)}
 
+/* about */
+#about{padding-top:72px}
+#about .mid{max-width:820px;margin-bottom:40px}
+.lede{margin-top:18px;font:500 clamp(19px,1.9vw,23px)/1.5 var(--head);letter-spacing:-.01em;color:var(--blue);text-wrap:balance}
+.tale{max-width:720px;margin:0 auto}
+.tale p{font-size:18px;line-height:1.75;color:#2b3444}
+.tale p+p{margin-top:20px}
+.tale p:first-child:first-letter{float:left;font:700 66px/.8 var(--head);color:var(--navy);padding:7px 9px 0 0}
+.three{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 44px}
+.three li{border-top:1px solid var(--line);padding-top:22px}
+.three h3{font-size:20px}
+.three p{margin-top:8px;font-size:16px;color:#3b4454}
+.skills{list-style:none;margin:48px 0 0;padding:26px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;font:600 15.5px/1.4 var(--head);color:var(--navy)}
+.skills li{display:flex;align-items:center;white-space:nowrap}
+.skills li+li:before{content:"";width:5px;height:5px;background:var(--orange);margin:0 15px}
+
 /* project cards */
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:5px;overflow:hidden;color:inherit;text-decoration:none}
@@ -168,6 +184,7 @@ footer a:hover{color:var(--glow)}
   .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 0}
   .facts li:nth-child(odd){padding-left:0;border-left:0}
 }
+@media(max-width:860px){.top .wrap{gap:20px}.menu{gap:18px}}
 @media(max-width:760px){
   .top .wrap{flex-wrap:wrap;gap:0 16px;padding-top:12px}
   .top .btn{margin-left:auto}
@@ -176,6 +193,14 @@ footer a:hover{color:var(--glow)}
   .frame{order:-1;width:220px;justify-self:start;margin-left:14px}
   section{padding:60px 0}
   .duo,.split,.cols{grid-template-columns:minmax(0,1fr)}
+  #about{padding-top:48px}
+  #about .mid{margin-bottom:30px}
+  .tale p{font-size:17px;line-height:1.7}
+  .tale p:first-child:first-letter{font-size:58px;padding:6px 8px 0 0}
+  .three{grid-template-columns:minmax(0,1fr);margin-top:40px}
+  .three li{padding:18px 0 20px}
+  .skills{margin-top:18px;justify-content:flex-start;display:grid;gap:9px}
+  .skills li:before,.skills li+li:before{content:"";width:5px;height:5px;background:var(--orange);margin:0 12px 0 0}
   .cards{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:24px;margin:0 -24px;padding:0 24px 14px}
   .card{flex:0 0 84%;scroll-snap-align:start}
   .split{gap:30px}
@@ -184,6 +209,7 @@ footer a:hover{color:var(--glow)}
   .facts b{font-size:25px}
   .rows li{grid-template-columns:minmax(0,1fr)}
 }
+@media(max-width:345px){.menu{font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -195,7 +221,7 @@ footer a:hover{color:var(--glow)}
 <header class="top"><div class="wrap">
   <a class="brand" href="#home">Salman Sang<i>i</i></a>
   <nav class="menu" aria-label="Main">
-    <a href="#work">Work</a><a href="#steel">Steel</a><a href="#products">Products</a><a href="#experience">Experience</a><a href="#talks">Talks</a>
+    <a href="#about">About</a><a href="#work">Work</a><a href="#steel">Steel</a><a href="#products">Products</a><a href="#experience">Experience</a><a href="#talks">Talks</a>
   </nav>
   <a class="btn small" href="https://alsanx.com/appointment/">Book a call</a>
 </div></header>
@@ -229,6 +255,21 @@ footer a:hover{color:var(--glow)}
   <li><b>6 case studies</b><i>Published</i><p>With results, on alsanx.com and anylogic.com</p></li>
   <li><b>Centech</b><i>Fall 2026 cohort</i><p>The Montréal accelerator. AlsanX is also a member of NGen</p></li>
 </ul></div>
+
+<section id="about"><div class="wrap">
+  <div class="mid"><p class="eye">About</p><h2>From the drawing board to the negotiating table</h2><p class="lede">I am an engineer who learned to negotiate, and an entrepreneur who still thinks in systems.</p></div>
+  <div class="tale">
+    <p>My career began with structures: foundations, steel frames, furnace buildings, the drawings on which everything else stands. Those first projects taught me to see a plant as one system, where a late drawing becomes a late foundation, and a late foundation becomes a late furnace. I still begin every project by asking what depends on what.</p>
+    <p>In time I moved from designing plants to speaking for the people who build them. For six years I represented Sarralle, a Spanish builder of steel plants, in the Middle East, working directly with owners and chief executives, across languages and cultures. Two meltshop contracts came out of those years, and I stayed with both projects long after the signature. A master’s degree at HEC Montréal, and the companies I cofounded in Spain and Turkey, completed my education.</p>
+    <p>Today I lead AlsanX in Montréal. We build digital twins of plants, ports and warehouses, so that an important decision can be tested before it is paid for. The tools are new. The work is the one I have always done: listen first, understand the whole, and bring the right people around one clear picture.</p>
+  </div>
+  <ul class="three">
+    <li><h3>Clarity</h3><p>I say early what will work and what will not, and I put our agreements in writing.</p></li>
+    <li><h3>Patience</h3><p>Large projects take years. I look for common ground, and I stay after the contract is signed.</p></li>
+    <li><h3>Respect</h3><p>I learn how each side works before I ask for something, and I give credit where it is due.</p></li>
+  </ul>
+  <ul class="skills" aria-label="Competencies"><li>Market development</li><li>Contract negotiation</li><li>Project coordination</li><li>Simulation and digital twins</li><li>International teams</li><li>Teaching</li></ul>
+</div></section>
 
 <section class="mist" id="work"><div class="wrap">
   <div class="mid"><p class="eye">Selected work</p><h2>What changed on the floor</h2><p class="sub">Six AlsanX projects, built with AnyLogic, NVIDIA Omniverse and VR. We keep client names private, but the method and the results are in each case study.</p></div>
